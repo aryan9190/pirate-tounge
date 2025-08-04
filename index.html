@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pirate's Tounge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Deck</a>
+        <a href="saved_dialogues.html">Chest</a>
+    </nav>
+
+    <div class="container">
+        <h1>Avast Ye! Speak Like a Pirate!</h1>
+        <div id="dialogueBox" class="dialogue-box">
+            "Shiver me timbers!"
+        </div>
+        <button class="action-button generate-button" data-action="generate">
+            <i class="ti ti-refresh"></i> Anoth-Arrr!
+        </button>
+        <button class="action-button save-button" data-action="save">
+            <i class="ti ti-bookmark"></i> Save This Gem!
+        </button>
+
+        <p id="saveMessage" class="feedback-message"></p>
+    </div>
+
+    <footer>
+        <p>
+            <a href="https://github.com/aryan9190" target="_blank" rel="noopener noreferrer">
+                <i class="ti ti-brand-github"></i>
+            </a>
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

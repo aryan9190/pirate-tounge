@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Chest</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Deck</a>
+        <a href="saved_dialogues.html">Chest</a>
+    </nav>
+
+    <div class="container">
+        <h1>Yer Treasure Chest of Dialogues!</h1>
+        <div id="savedDialoguesList" class="saved-list-container">
+            <ul id="dialoguesUl">
+            </ul>
+            <p id="emptyMessage" class="empty-list-message" style="display: none;"></p>
+        </div>
+        <button class="action-button clear-button" data-action="clear">
+            <i class="ti ti-eraser"></i> Clear Yer Chest!
+        </button>
+        <a href="index.html" class="action-button return-button">
+            <i class="ti ti-compass"></i> Return to the Deck
+        </a>
+    </div>
+
+    <footer>
+        <p>
+            <a href="https://github.com/aryan9190" target="_blank" rel="noopener noreferrer">
+                <i class="ti ti-brand-github"></i>
+            </a>
+        </p>
+    </footer>
+
+    <script src="js/saved.js"></script>
+</body>
+</html>
